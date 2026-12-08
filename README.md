@@ -2,7 +2,7 @@
 
 ## 免安装下载
 
-Windows 上如果不想安装 Python，请下载免安装包 [连点器-免安装.zip](https://github.com/fen-zx/clicker/releases/download/v1.0.0/连点器-免安装.zip)（[发布页](https://github.com/fen-zx/clicker/releases/tag/v1.0.0)）。
+Windows 上如果不想安装 Python，请下载免安装包 [连点器-免安装.zip](https://github.com/fen-zx/clicker/releases/download/v1.0.0/clicker-no-install.zip)（[发布页](https://github.com/fen-zx/clicker/releases/tag/v1.0.0)）。保存到电脑上的文件名是 `clicker-no-install.zip`。
 
 1. 解压整个文件夹，不要只拿出里面的某一个文件。
 2. 保留 `app/` 和 `runtime/`，和 `连点器.exe` 放在一起。
